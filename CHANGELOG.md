@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.26](https://github.com/gkalian/amuzing-file-browser/compare/v1.4.25...v1.4.26) (2026-12-17)
+
+### Bug Fixes
+
+* update libs ([e0b0c78](https://github.com/gkalian/amuzing-file-browser/commit/e0b0c780567567880549c65264622e99a994698b))
+* update renovate config ([1799a59](https://github.com/gkalian/amuzing-file-browser/commit/1799a595a44b1812f6a8b4d000905e3369a838a4))
+
 ## [1.4.25](https://github.com/gkalian/amuzing-file-browser/compare/v1.4.24...v1.4.25) (2026-10-31)
 
 ### Bug Fixes
